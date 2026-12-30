@@ -1,7 +1,7 @@
 {
   "id": "AS45-1EF48DB72699CB1C90D5",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Диспетчер задач руководства",
   "agent": "avto-executive-task-dispatcher",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "c793f95503d62cdcbf9fef4a19c29e7f8186fa8148f4f8c6b2b5fc1fda9a4b39"
+  "licensee": "public",
+  "terms_sha256": "28da0fa9dae52700ebcf9aa9cdc58803c8c17a9c1acd95ebb55417198e7e32d9",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
